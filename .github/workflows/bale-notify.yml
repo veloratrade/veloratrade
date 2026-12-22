@@ -8,7 +8,7 @@ on:
     workflows:
       - "Velora CI"
       - "Quality Gate"
-      - "Deploy to Production"
+      - "Deploy Production"
       - "Deploy Staging"
     types: [completed]
 
